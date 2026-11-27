@@ -25,11 +25,11 @@ Material teórico abordado ao longo do semestre:
 
 | Aula | Arquivo | Principais Tópicos |
 | :--- | :--- | :--- |
-| **Aula 01** | `Aula 01 - Apresentação da Disciplina de Web Design.pdf` | Plano de ensino e visão geral da web. |
+| **Aula 01** | `Aula 01 - Apresentação da Disciplina de Web Design.pdf` | Visão geral da web. |
 | **Aula 02** | `Aula 02 - Introdução a Web Design e Controle de Versões.pdf` | Conceitos de UI/UX, responsividade, versionamento semântico, Git, GitHub e deploy na Vercel. |
 | **Aula 03** | `Aula 03 - Fundamentos do HTML.pdf` | Estrutura básica do HTML5, tags semânticas (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`) e formatação de texto. |
 | **Aula 04** | `Aula 04 - Mídias em HTML.pdf` | Inserção de imagens, vídeos, áudios, formulários, links, listas, tabelas, `id` e `class`. |
-| **Aula 05** | `Aula 05 - SEO com HTML.pdf` | Otimização para mecanismos de busca, meta tags, hierarquia de headings, acessibilidade e dados estruturados (JSON-LD). |
+| **Aula 05** | `Aula 05 - SEO com HTML.pdf` | Otimização para mecanismos de busca, meta tags, hierarquia de headings, acessibilidade e dados estruturados. |
 | **Aula 06** | `Aula 06 - CSS_ Seletores, Cores, Tipografia e Layouts Básicos.pdf` | CSS externo, interno e inline, seletores, cores, tipografia, benchmarking e prototipação. |
 | **Aula 07** | `Aula 07 - CSS_ Box Model e Flexbox.pdf` | Gestão ágil (Scrum/Backlog), Box Model (`margin`, `border`, `padding`, `content`) e alinhamento com Flexbox. |
 | **Aula 08** | `Aula 08 - JS_ Sintaxe, Variáveis e Estruturas.pdf` | Variáveis (`let`, `const`), operadores, condicionais, laços, funções, arrays, objetos e manipulação do DOM. |
