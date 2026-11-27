@@ -15,7 +15,7 @@ Repositório dedicado ao armazenamento e organização dos materiais de aula, at
 * **Instituição:** Centro Universitário Facens (UniFacens)
 * **Curso:** Engenharia da Computação
 * **Disciplina:** Web Design (2º Semestre / 2026)
-* **Professor:** Prof. Me. Deivison S. Takatu
+* **Professor:** Prof. Me. Deivison S. Takatu [Acessar Perfil](https://github.com/deivisontakatu)
 
 ---
 
